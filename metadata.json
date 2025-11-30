@@ -1,0 +1,5 @@
+{
+  "name": "三火算法竞赛记录工具",
+  "description": "A smart algorithm problem tracker with Gemini AI integration for code review, tagging, and Codeforces automation.",
+  "requestFramePermissions": []
+}
